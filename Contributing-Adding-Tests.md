@@ -17,4 +17,4 @@ Add test functions in `Phase1/tests/test_langgraph_parity.py`:
 1. Construct the LangGraph `StateGraph`.
 2. Compile with `agentmesh_adapter.compile(builder)`.
 3. Assert state dictionary matching expected results.
-4. Run `PYTHONPATH=python_adapter uv run python tests/test_langgraph_parity.py`.\n
+4. Run `PYTHONPATH=python_adapter uv run python tests/test_langgraph_parity.py`.
