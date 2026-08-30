@@ -38,4 +38,4 @@
 
 **Contributing**
 - [[Development Setup|Contributing-Development-Setup]]
-- [[Adding Tests|Contributing-Adding-Tests]]\n
+- [[Adding Tests|Contributing-Adding-Tests]]
